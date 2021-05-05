@@ -233,3 +233,11 @@ This is our project logic in a nutshel. While it is quite simple, our team of fo
     }
 ```
 
+
+***
+
+### People working on this project
+* Aidas Vaičiukynas
+* Mantas Ramančionis
+* Tadas Sipavičius
+* Vilius Albrechtas
